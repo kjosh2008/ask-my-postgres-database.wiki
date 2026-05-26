@@ -10,6 +10,16 @@ Natural language interface for PostgreSQL databases using AI. Ask questions in p
 - **[Installation](Installation)** - Detailed installation instructions
 - **[Configuration](Configuration)** - Configure your setup
 
+### Documentation
+- [API Reference](API-Reference)
+- [Query Examples](Query-Examples)
+- [Architecture](System-Architecture)
+- [FAQ](FAQ)
+
+### Links
+- [GitHub Repo](https://github.com/kjosh2008/ask-my-postgres-database)
+- [Report Issue](https://github.com/kjosh2008/ask-my-postgres-database/issues)
+
 ### Using the Application
 - **[User Guide](User-Guide)** - How to use the application
 - **[Query Examples](Query-Examples)** - Example queries and use cases
